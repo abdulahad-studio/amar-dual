@@ -1,1 +1,8 @@
-{"body":"আপনি পুরনো version ব্যবহার করছেন। এর মধ্যে যা যা ঠিক করা হয়েছে:\n\n✅ Clone বানানোর error ও crash ঠিক করা হয়েছে\n✅ Google Play services চালু করার option (dashboard-এর ⋮ menu)\n✅ Dashboard-এ শুধু আসল clone দেখায়\n✅ Play Store clone-এর crash ঠিক করা হয়েছে\n✅ VPN permission dialog সরানো হয়েছে\n✅ Dark/Light switch ও slide এখন smooth\n✅ Facebook/WhatsApp clone crash ঠিক করা হয়েছে\n✅ Notification এখন বাংলায়, silent\n✅ About page: Amar Dual, TechPara, Developer ও License card\n✅ Auto-update ও update notice system\n\nনতুন version পেতে Settings / ⋮ থেকে \"Update check করো\"-তে click করে update করে নিন!\n\nধন্যবাদ! — TechPara","dismissButton":"পরে","latestVersion":"4.3.4","noticeId":"2026-12-30-v4.3.4","title":"🎉 Amar Dual নতুন আপডেট এসেছে!","updateButton":"Update check করো"}
+{
+  "body": "আপনি পুরনো version ব্যবহার করছেন। এর মধ্যে যা যা ঠিক করা হয়েছে:\n\n✅ Clone বানানোর error ও crash ঠিক করা হয়েছে\n✅ Google Play services চালু করার option (dashboard-এর ⋮ menu)\n✅ Dashboard-এ শুধু আসল clone দেখায়\n✅ Play Store clone-এর crash ঠিক করা হয়েছে\n✅ VPN permission dialog সরানো হয়েছে\n✅ Dark/Light switch ও slide এখন smooth\n✅ Facebook/WhatsApp clone crash ঠিক করা হয়েছে\n✅ Notification এখন বাংলায়, silent\n✅ About page-এ শুধু TechPara Facebook আর GitHub icon\n✅ Auto-update ও update notice system\n\nনতুন version পেতে Settings / ⋮ থেকে \"Update check করো\"-তে click করে update করে নিন!\n\nধন্যবাদ! — TechPara",
+  "dismissButton": "পরে",
+  "latestVersion": "4.3.6",
+  "noticeId": "2026-12-30-v4.3.6",
+  "title": "🎉 Amar Dual নতুন আপডেট এসেছে!",
+  "updateButton": "Update check করো"
+}
