@@ -1,8 +1,8 @@
 {
-  "noticeId": "2026-12-31-v4.5.2",
-  "latestVersion": "4.5.2",
+  "noticeId": "2026-12-31-v4.5.3",
+  "latestVersion": "4.5.3",
   "title": "🎉 Amar Dual নতুন আপডেট এসেছে!",
-  "body": "নতুন version v4.5.2 এসেছে!\n\n✅ নতুন clean premium design\n✅ App Lock নতুন style — neon animation, galaxy PIN screen\n✅ PIN pad সাজানো 1-9, মাঝখানে 0\n✅ Hide Apps Coming Soon\n✅ Clone page-এ What's New banner\n✅ লেখা কাটা bug fix\n\nUpdate করতে Settings/⋮ থেকে “Update check করো” চাপো।\n\nধন্যবাদ! — TechPara",
+  "body": "নতুন version v4.5.3 এসেছে!\n\n✅ Play Protect install block fix\n✅ অপ্রয়োজনীয় sensitive permission সরানো\n✅ নতুন clean premium design\n✅ App Lock neon animation, galaxy PIN screen\n✅ Hide Apps Coming Soon\n\nUpdate করতে Settings/⋮ থেকে “Update check করো” চাপো।\n\nধন্যবাদ! — TechPara",
   "updateButton": "Update check করো",
   "dismissButton": "পরে"
 }
